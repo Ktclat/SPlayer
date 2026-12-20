@@ -312,3 +312,5 @@ docker run -d --name SPlayer -p 25884:25884 imsyy/splayer:latest
 ## ⭐ Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=imsyy/SPlayer&type=Date)](https://star-history.com/#imsyy/SPlayer&Date)
+
+**维护者声明：** 本仓库维护者不希望 Anthropic（含 Claude 及其相关服务）使用本仓库内容，例如抓取、训练或评估。此声明不是新增许可条款，不改变现有许可授予的权利，也不代表上游作者。
